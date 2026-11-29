@@ -372,6 +372,7 @@ Tools
 * :heavy_dollar_sign: [Fusion Character Animator](http://loopengo.free.fr/) - small tool for Clickteam Fusion 2.5 to facilitate the animation of 2D character sprites for developers. https://patlegoman.itch.io/fusion-character-animator
 * :o2: [ScreenToGif](https://github.com/NickeManarin/ScreenToGif) - record a selected area of your screen and save it as a Gif 
 * :heavy_dollar_sign: [Spine](http://esotericsoftware.com/) - Spine is dedicated to 2D animation, providing an efficient workflow both for creating amazing animation and for integrating it into your games. 
+* :heavy_dollar_sign: [SpriteStudio](https://www.webtech.co.jp/eng/spritestudio/) - 2D animation tool: an artist adds bones, mesh deformation and effects to their own illustrations. Open-source players run the animations in several game engines and on the Web.
 * :o2: [DragonBones](http://dragonbones.effecthub.com) - The Open Source 2D skeleton animation solution for Flash 
 * :o2: [LWF](http://gree.github.io/lwf/) - Lightweight SWF. LWF is an animation engine that can play animation data converted from FLASH contents in HTML5, Unity, Cocos2d-x, iOS UIKit, and more. 
 
